@@ -118,7 +118,7 @@ libclang==16.0.6
 littleutils==0.2.4
 llvmlite==0.41.1
 lxml==5.1.0
-Markdown==3.5.2
+Markdown==3.8.1
 markdown-it-py==3.0.0
 markdown2==2.5.0
 MarkupSafe @ file:///croot/markupsafe_1704205993651/work
