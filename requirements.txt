@@ -189,7 +189,7 @@ pycparser==2.21
 pydantic==2.8.2
 pydantic-settings==2.3.4
 pydantic_core==2.20.1
-Pygments==2.17.2
+Pygments==2.20.0
 pynndescent==0.5.12
 pyparsing==3.1.2
 pyphen==0.15.0
